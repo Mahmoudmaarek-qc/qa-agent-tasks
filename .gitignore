@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+*.log
+node_modules/
+# raw API evidence and logs (may contain internal payloads)
+generated/**/*.json
+collections/
+.mcp.json

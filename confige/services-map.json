@@ -1,0 +1,12 @@
+{
+  "app_services": {
+    "booking-api-dev": "https://booking-api-dev.azurewebsites.net",
+    "booking-api-stg": "https://booking-api-stg.azurewebsites.net"
+  },
+  "suppliers": {
+    "Amadeus": {
+      "supplier_code": "AMADEUS_01",
+      "header_key": "X-Supplier-Id"
+    }
+  }
+}
