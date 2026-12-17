@@ -1,0 +1,17 @@
+appServices = {
+    NWSTG1 : "https://ndc-integration-stg-ne-1.calmplant-96dd21b3.northeurope.azurecontainerapps.io/",
+    NWSTG2 : "https://ndc-integration-stg-ne-2.calmplant-96dd21b3.northeurope.azurecontainerapps.io/",
+    NWSTG3 : "https://ndc-integration-stg-ne-3.calmplant-96dd21b3.northeurope.azurecontainerapps.io/",
+    NWSTG4 : "https://ndc-integration-stg-ne-4.calmplant-96dd21b3.northeurope.azurecontainerapps.io/",
+    NWSTG5 : "https://ndc-integration-stg-ne-5.calmplant-96dd21b3.northeurope.azurecontainerapps.io/",
+    NWSTG6 : "https://ndc-integration-stg-ne-6.calmplant-96dd21b3.northeurope.azurecontainerapps.io/",
+    NWSTG7 : "https://ndc-integration-stg-ne-7.calmplant-96dd21b3.northeurope.azurecontainerapps.io/",
+    NWSTG8 : "https://ndc-integration-stg-ne-8.calmplant-96dd21b3.northeurope.azurecontainerapps.io/",
+    NWSTG9 : "https://ndc-integration-stg-ne-9.calmplant-96dd21b3.northeurope.azurecontainerapps.io/",
+    NWSTG10 : "https://ndc-integration-stg-ne-10.calmplant-96dd21b3.northeurope.azurecontainerapps.io/",
+    NWSTG11 : "https://ndc-integration-stg-ne-11.calmplant-96dd21b3.northeurope.azurecontainerapps.io/",
+    NWSTG12 : "https://ndc-integration-stg-ne-12.calmplant-96dd21b3.northeurope.azurecontainerapps.io/",
+    NWSTG13 : "https://ndc-integration-stg-ne-13.calmplant-96dd21b3.northeurope.azurecontainerapps.io/",
+    NWSTG14 : "https://ndc-integration-stg-ne-14.calmplant-96dd21b3.northeurope.azurecontainerapps.io/"
+}
+

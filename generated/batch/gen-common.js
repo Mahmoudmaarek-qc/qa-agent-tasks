@@ -1,0 +1,11 @@
+const fs = require("fs");
+const BASE = "https://ndc-integration-stg-ne-3.calmplant-96dd21b3.northeurope.azurecontainerapps.io/";
+const wi = (id) => JSON.parse(fs.readFileSync(`wi-${id}.json`, "utf8").replace(/^\uFEFF/, ""));
+const ab = (k, v) => (typeof v === "string" && v.length > 80 ? v.slice(0, 40) + "…<" + v.length + " chars abbreviated>" : v);
+const J = (o) => JSON.stringify(o, ab, 2);
+const log = (f) => JSON.parse(fs.readFileSync(`batch/${f}`, "utf8"));
+const meta = (id) => { const w = wi(id); return { id, title: w.title, type: w.type, state: w.state, att: (w.attachments || []).map((a) => a.name) }; };
+const head = (id, kind) => { const m = meta(id); return `# ${kind} – Work Item ${id}\n\nSource: https://dev.azure.com/tilde-technology/NDCIntegrations/_workitems/edit/${id} (fetched with \`scripts/get-work-item.js\`, 2026-12-17). Project \`NDCIntegrations\` is assumed from earlier analyses.\n\n**${m.title}**\n\n`; };
+const env = (sup, cs) => `| Field | Value |\n|---|---|\n| App Service | NWSTG3 (from \`environments/app-services\`) |\n| Base URL | ${BASE} |\n| Supplier / credentials | ${sup} / ${cs} |\n| Run date | 2026-12-17 |\n`;
+const write = (f, s) => fs.writeFileSync(f, s);
+module.exports = { fs, BASE, wi, J, log, meta, head, env, write, ab };

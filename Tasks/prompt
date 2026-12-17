@@ -1,0 +1,26 @@
+Read the list of Azure DevOps work item IDs from `Tasks\RC-tasks-no` (one ID per line; ignore empty lines or comments).
+
+Process each work item ID sequentially by executing the following pipeline:
+
+1. **Step 1 — Analyze (`ado-story-analyzer`):**
+   - Run the `ado-story-analyzer` skill for the current `<ID>`.
+   - Generate and save `generated/analysis-<ID>.md`.
+
+2. **Step 2 — Reproduce (`ado-bug-reproducer`):**
+   - Using `generated/analysis-<ID>.md`, run the `ado-bug-reproducer` skill for `<ID>`.
+   - Execute the relevant API request(s) via Newman (and capture a UI screenshot via Playwright MCP if applicable).
+   - Generate and save `generated/repro-evidence-<ID>.md` containing concrete evidence (sanitized raw JSON response and/or screenshot) proving whether the bug is reproduced or not.
+
+3. **Step 3 — Verify / Capture Pass-Fail Evidence (`ado-fix-verifier`):**
+   - If the bug/task requires fix verification against a specific `App Service` or `Supplier`, run `ado-fix-verifier` using the context found in the work item (or note `Needs App Service/Supplier` if ambiguous and cannot be executed safely).
+   - Save `generated/verification-<ID>.md` with the final verdict (`PASSED / FIXED` or `FAILED / STILL FAILING`) and the supporting JSON/screenshot proof.
+
+4. **Error Handling:**
+   - If any single ID fails to fetch or execute, log the error clearly for that ID and **continue processing the remaining IDs** without stopping the whole batch.
+
+5. **Final Consolidated Summary Report:**
+   - After all IDs in the file have been processed, generate a single master report at `generated/batch-summary-report.md` containing:
+     - **Summary Table** with columns: `Work Item ID` | `Title` | `Analysis File` | `Repro Status` | `Final Verdict (Pass / Fail / Blocked)` | `Evidence File Path`
+     - **Key Findings & Failures:** Brief breakdown of every failed or blocked item and its root cause / HTTP status.
+     - **Totals:** Total tasks processed, passed, failed, and blocked.
+   - Display a concise version of this summary table in the chat when finished.
