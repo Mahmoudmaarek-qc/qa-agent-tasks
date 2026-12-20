@@ -1,7 +1,8 @@
 const fs = require("fs");
 const crypto = require("crypto");
 const BASE = process.env.BASE || "https://ndc-integration-stg-ne-3.calmplant-96dd21b3.northeurope.azurecontainerapps.io/";
-const COLL = "C:/Users/M_m3arek/Downloads/NDC Integrations Caching - V2.postman_collection.json";
+const LOCAL = "C:/Users/SH-24/Downloads/qa-agent/collections/NDC Integrations Caching - V2- Ancillaries.postman_collection";
+const COLL = fs.existsSync("C:/Users/M_m3arek/Downloads/NDC Integrations Caching - V2.postman_collection.json") ? "C:/Users/M_m3arek/Downloads/NDC Integrations Caching - V2.postman_collection.json" : LOCAL;
 const col = JSON.parse(fs.readFileSync(COLL, "utf8"));
 const KEY = (col.variable.find((v) => v.key === "Head1") || {}).value;
 if (!KEY) throw new Error("no api key in collection");

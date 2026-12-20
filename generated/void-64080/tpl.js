@@ -1,0 +1,11 @@
+const fs = require("fs");
+const { strip } = require("./flow");
+const D = "C:/Users/SH-24/Downloads/";
+const load = (f) => JSON.parse(fs.readFileSync(D + f, "utf8").replace(/^\uFEFF/, ""));
+const v1 = load("NDC Integrations Caching-V1.postman_collection"), v2 = load("NDC Integrations Caching - V2.postman_collection.json");
+const find = (c, n) => { let r; (function w(i) { for (const x of i) { if (x.item) w(x.item); else if (x.name === n) r = x; } })(c.item); return r; };
+const show = (c, n) => { const q = find(c, n); let b = (q.request.body && q.request.body.raw) || ""; try { b = JSON.stringify(JSON.parse(strip(b))); } catch (e) { b = strip(b).replace(/\s+/g, " "); } console.log("##", n, b.slice(0, +process.argv[2] || 1500)); };
+console.log("--- V1");
+for (const n of ["CI_FlightBookRequest", "CI_FlightHoldRequest", "CI_RetreiveBooking", "CI_BookAfterHold", "CI_FareConfirm AfterHold", "CI_CancelHold"]) show(v1, n);
+console.log("--- V2");
+for (const n of ["CI_VoidPNR", "CI_FareConfirm AfterHold", "CI_CancelHold", "CI_RetreiveBooking"]) show(v2, n);

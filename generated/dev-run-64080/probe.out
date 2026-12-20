@@ -1,0 +1,41 @@
+ping status 400 {"Status":400,"TransactionId":"0d5769e7-1703-4917-8a13-103f12f7e02f","ErrorCode":"NDC-INT-TEC-A0001","ErrorMessage":"Invalid request. Please check the request parameters and try again.","Context":[{"Name":"PredicateValidator","Value":"The credentials for the selected supplier do not exist or are not active. Please verify the 'credentialsSelector' value."}]}
+USBangla  EGY   400 offers - {"status":400,"transactionId":"0e16bb86-ab44-481f-9606-8b7fc5b5f848","errorCode":"1001","errorMessage":"Validation errors occurred. Please check your request.","context":
+USBangla  UAE   400 offers - {"status":400,"transactionId":"f94e31b2-2e07-48c3-9478-93f69f657bcf","errorCode":"1001","errorMessage":"Validation errors occurred. Please check your request.","context":
+USBangla  KSA   400 offers - {"status":400,"transactionId":"66dcac06-08fb-4842-921a-a82064aa42e1","errorCode":"1001","errorMessage":"Validation errors occurred. Please check your request.","context":
+USBangla  USA   400 offers - {"status":400,"transactionId":"87ba095b-ee54-420b-8431-52d4f739f039","errorCode":"1001","errorMessage":"Validation errors occurred. Please check your request.","context":
+USBangla  KWI   400 offers - {"status":400,"transactionId":"201b0095-4937-4f7e-8a36-e5e1d3a7b7dd","errorCode":"1001","errorMessage":"Validation errors occurred. Please check your request.","context":
+USBangla  EGY2  400 offers - {"status":400,"transactionId":"416c4121-35fa-4e91-b363-dcb97e33c8d9","errorCode":"1001","errorMessage":"Validation errors occurred. Please check your request.","context":
+USBangla  EGY3  400 offers - {"status":400,"transactionId":"e6228c71-1f8c-460e-a9a7-24f4820d4d60","errorCode":"1001","errorMessage":"Validation errors occurred. Please check your request.","context":
+USBangla  UAE2  400 offers - {"status":400,"transactionId":"62ae413a-afe4-493f-b230-076c21a20f04","errorCode":"1001","errorMessage":"Validation errors occurred. Please check your request.","context":
+USBangla  KSA2  400 offers - {"status":400,"transactionId":"6a664be8-69c4-4ea2-baf3-902bcfeea55b","errorCode":"1001","errorMessage":"Validation errors occurred. Please check your request.","context":
+USBangla  None  400 offers - {"status":400,"transactionId":"3ff43a23-9919-4f25-932f-9c7a28abf9c2","errorCode":"1001","errorMessage":"Validation errors occurred. Please check your request.","context":
+Bangla    EGY   400 offers - Invalid request. Please check the request parameters and try again.
+Bangla    UAE   200 offers 30 
+Bangla    KSA   400 offers - Invalid request. Please check the request parameters and try again.
+Bangla    USA   400 offers - Invalid request. Please check the request parameters and try again.
+Bangla    KWI   400 offers - Invalid request. Please check the request parameters and try again.
+Bangla    EGY2  500 offers - Unknown error occured. Please keep the transaction id as a reference.
+Bangla    EGY3  500 offers - Unknown error occured. Please keep the transaction id as a reference.
+Bangla    UAE2  400 offers - Invalid request. Please check the request parameters and try again.
+Bangla    KSA2  400 offers - Invalid request. Please check the request parameters and try again.
+Bangla    None  400 offers - {"status":400,"transactionId":"b5933139-f808-4204-9bd8-9099a08a6622","errorCode":"1001","errorMessage":"Validation errors occurred. Please check your request.","context":
+UsBangla  EGY   400 offers - {"status":400,"transactionId":"4b2ebac8-7d4c-4c45-82b8-bc605fb99e2b","errorCode":"1001","errorMessage":"Validation errors occurred. Please check your request.","context":
+UsBangla  UAE   400 offers - {"status":400,"transactionId":"8ba47f9d-3480-491c-b2d3-140e331221cb","errorCode":"1001","errorMessage":"Validation errors occurred. Please check your request.","context":
+UsBangla  KSA   400 offers - {"status":400,"transactionId":"c96e07ba-d682-4d74-885f-8dbda392aff3","errorCode":"1001","errorMessage":"Validation errors occurred. Please check your request.","context":
+UsBangla  USA   400 offers - {"status":400,"transactionId":"07b6611b-9b24-4941-802c-1d772c13d7e2","errorCode":"1001","errorMessage":"Validation errors occurred. Please check your request.","context":
+UsBangla  KWI   400 offers - {"status":400,"transactionId":"863ea0de-53b5-4aa0-8ab2-3a3cd67e30d9","errorCode":"1001","errorMessage":"Validation errors occurred. Please check your request.","context":
+UsBangla  EGY2  400 offers - {"status":400,"transactionId":"6799cbad-3b21-471a-982b-9079dc0173b6","errorCode":"1001","errorMessage":"Validation errors occurred. Please check your request.","context":
+UsBangla  EGY3  400 offers - {"status":400,"transactionId":"1ef900a5-987b-4f16-b66a-78441dd11c42","errorCode":"1001","errorMessage":"Validation errors occurred. Please check your request.","context":
+UsBangla  UAE2  400 offers - {"status":400,"transactionId":"8611a4a1-6218-4dea-9b7c-9a15dd0eff0e","errorCode":"1001","errorMessage":"Validation errors occurred. Please check your request.","context":
+UsBangla  KSA2  400 offers - {"status":400,"transactionId":"59751254-6533-43af-8e19-6e2775f1ea33","errorCode":"1001","errorMessage":"Validation errors occurred. Please check your request.","context":
+UsBangla  None  400 offers - {"status":400,"transactionId":"4da7b97b-0b77-4ebb-a715-833e171df5e0","errorCode":"1001","errorMessage":"Validation errors occurred. Please check your request.","context":
+Tarco     EGY   400 offers - Invalid request. Please check the request parameters and try again.
+Tarco     UAE   200 offers 1 
+Tarco     KSA   400 offers - Invalid request. Please check the request parameters and try again.
+Tarco     USA   400 offers - Invalid request. Please check the request parameters and try again.
+Tarco     KWI   400 offers - Invalid request. Please check the request parameters and try again.
+Tarco     EGY2  500 offers - Unknown error occured. Please keep the transaction id as a reference.
+Tarco     EGY3  500 offers - Unknown error occured. Please keep the transaction id as a reference.
+Tarco     UAE2  400 offers - Invalid request. Please check the request parameters and try again.
+Tarco     KSA2  400 offers - Invalid request. Please check the request parameters and try again.
+Tarco     None  400 offers - {"status":400,"transactionId":"931171b9-589d-4ab3-889f-bcd7de3fbcde","errorCode":"1001","errorMessage":"Validation errors occurred. Please check your request.","context":

@@ -6,7 +6,7 @@ const DOB = { ADT: "1990-01-28T00:00:00.000Z", CHD: "2018-01-28T00:00:00.000Z", 
 
 function paxBody(responseId, offerId, counts) {
   const b = JSON.parse(strip(findReq("CI_AddPassenger Copy").request.body.raw).replace(/,(\s*[}\]])/g, "$1"));
-  const tmpl = b.passengersList["0"];
+  const tmpl = b.passengersList["0"] || b.passengersList["1"] || Object.values(b.passengersList)[0];
   b.passengersList = {}; let n = 0;
   for (const type of ["ADT", "CHD", "INF"]) for (let i = 0; i < (counts[type] || 0); i++, n++) {
     const x = JSON.parse(JSON.stringify(tmpl)); const first = ({ ADT: "Adam", CHD: "Chris", INF: "Ivan" })[type] + "abcdefghij"[i];
